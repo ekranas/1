@@ -867,11 +867,8 @@
   <programme start="20261210002900 +0200" stop="20261210011400 +0200" channel="1">
     <title lang="ru">Смертельні перегони</title>
   </programme>
-  <programme start="20261210011400 +0200" stop="20261210020200 +0200" channel="1">
+  <programme start="20261210011400 +0200" stop="20261210024400 +0200" channel="1">
     <title lang="ru">Грозовий шторм</title>
-  </programme>
-  <programme start="20261210020200 +0200" stop="20261210024400 +0200" channel="1">
-    <title lang="ru">Мистецтво обману</title>
   </programme>
   <programme start="20261210024400 +0200" stop="20261210034600 +0200" channel="1">
     <title lang="ru">Нічия земля</title>
@@ -1155,140 +1152,284 @@
   <programme start="20261213012800 +0200" stop="20261213024000 +0200" channel="1">
     <title lang="ru">Останній рівень: Втеча з Ранкали</title>
   </programme>
-  <programme start="20261213024000 +0200" stop="20261213040700 +0200" channel="1">
+  <programme start="20261213024000 +0200" stop="20261213025500 +0200" channel="1">
     <title lang="ru">Не попадись</title>
   </programme>
-  <programme start="20261213040700 +0200" stop="20261213054000 +0200" channel="1">
+  <programme start="20261213025500 +0200" stop="20261213040700 +0200" channel="1">
+    <title lang="ru">Інопланетне вторгнення</title>
+  </programme>
+  <programme start="20261213040700 +0200" stop="20261213042300 +0200" channel="1">
     <title lang="ru">Смертельні перегони</title>
   </programme>
-  <programme start="20261213054000 +0200" stop="20261213072300 +0200" channel="1">
-    <title lang="ru">Мистецтво обману</title>
-  </programme>
-  <programme start="20261213072300 +0200" stop="20261213091100 +0200" channel="1">
-    <title lang="ru">Ніндзя. Незламне серце</title>
-  </programme>
-  <programme start="20261213091100 +0200" stop="20261213103700 +0200" channel="1">
-    <title lang="ru">Метеор: Перший контакт</title>
-  </programme>
-  <programme start="20261213103700 +0200" stop="20261213120100 +0200" channel="1">
-    <title lang="ru">Контракти</title>
-  </programme>
-  <programme start="20261213120100 +0200" stop="20261213134800 +0200" channel="1">
-    <title lang="ru">Під водою</title>
-  </programme>
-  <programme start="20261213134800 +0200" stop="20261213152500 +0200" channel="1">
-    <title lang="ru">Кров вікінгів</title>
-  </programme>
-  <programme start="20261213152500 +0200" stop="20261213165300 +0200" channel="1">
-    <title lang="ru">Нічия земля</title>
-  </programme>
-  <programme start="20261213165300 +0200" stop="20261213183700 +0200" channel="1">
-    <title lang="ru">Не вір нікому</title>
-  </programme>
-  <programme start="20261213183700 +0200" stop="20261213201600 +0200" channel="1">
-    <title lang="ru">Грозовий шторм</title>
-  </programme>
-  <programme start="20261213201600 +0200" stop="20261213214800 +0200" channel="1">
-    <title lang="ru">Небезпечне небо</title>
-  </programme>
-  <programme start="20261213214800 +0200" stop="20261213232200 +0200" channel="1">
-    <title lang="ru">Незнайомці на порозі</title>
-  </programme>
-  <programme start="20261213232200 +0200" stop="20261214005500 +0200" channel="1">
-    <title lang="ru">Чужі проти Титаніка</title>
-  </programme>
-  <programme start="20261214005500 +0200" stop="20261214023100 +0200" channel="1">
-    <title lang="ru">Астероїдогеддон</title>
-  </programme>
-  <programme start="20261214023100 +0200" stop="20261214041300 +0200" channel="1">
-    <title lang="ru">Виконавець</title>
-  </programme>
-  <programme start="20261214041300 +0200" stop="20261214054500 +0200" channel="1">
-    <title lang="ru">Колайдер</title>
-  </programme>
-  <programme start="20261214054500 +0200" stop="20261214072800 +0200" channel="1">
-    <title lang="ru">Підозрюваний</title>
-  </programme>
-  <programme start="20261214072800 +0200" stop="20261214091000 +0200" channel="1">
-    <title lang="ru">Містерія</title>
-  </programme>
-  <programme start="20261214091000 +0200" stop="20261214104000 +0200" channel="1">
-    <title lang="ru">Зрада</title>
-  </programme>
-  <programme start="20261214104000 +0200" stop="20261214121400 +0200" channel="1">
-    <title lang="ru">Бун: Мисливець за головами</title>
-  </programme>
-  <programme start="20261214121400 +0200" stop="20261214134600 +0200" channel="1">
-    <title lang="ru">Небезпечне небо</title>
-  </programme>
-  <programme start="20261214134600 +0200" stop="20261214151800 +0200" channel="1">
-    <title lang="ru">Час смерті</title>
-  </programme>
-  <programme start="20261214151800 +0200" stop="20261214164100 +0200" channel="1">
-    <title lang="ru">Морський змій</title>
-  </programme>
-  <programme start="20261214164100 +0200" stop="20261214181300 +0200" channel="1">
-    <title lang="ru">Мегалодон: Відродження</title>
-  </programme>
-  <programme start="20261214181300 +0200" stop="20261214194900 +0200" channel="1">
-    <title lang="ru">Інопланетний хижак</title>
-  </programme>
-  <programme start="20261214194900 +0200" stop="20261214213500 +0200" channel="1">
-    <title lang="ru">Зрадник</title>
-  </programme>
-  <programme start="20261214213500 +0200" stop="20261214232700 +0200" channel="1">
-    <title lang="ru">Кривава весна</title>
-  </programme>
-  <programme start="20261214232700 +0200" stop="20261215005300 +0200" channel="1">
+  <programme start="20261213042300 +0200" stop="20261213054000 +0200" channel="1">
     <title lang="ru">Відстрочка</title>
   </programme>
-  <programme start="20261215005300 +0200" stop="20261215023000 +0200" channel="1">
-    <title lang="ru">Номад: Початок</title>
+  <programme start="20261213054000 +0200" stop="20261213070800 +0200" channel="1">
+    <title lang="ru">Мистецтво обману</title>
   </programme>
-  <programme start="20261215023000 +0200" stop="20261215035500 +0200" channel="1">
-    <title lang="ru">Світ предків</title>
-  </programme>
-  <programme start="20261215035500 +0200" stop="20261215053400 +0200" channel="1">
-    <title lang="ru">Далекий схил</title>
-  </programme>
-  <programme start="20261215053400 +0200" stop="20261215070600 +0200" channel="1">
-    <title lang="ru">Спокутування гріхів</title>
-  </programme>
-  <programme start="20261215070600 +0200" stop="20261215083800 +0200" channel="1">
-    <title lang="ru">Брудна брехня</title>
-  </programme>
-  <programme start="20261215083800 +0200" stop="20261215101200 +0200" channel="1">
-    <title lang="ru">Подорож у джунглях</title>
-  </programme>
-  <programme start="20261215101200 +0200" stop="20261215114300 +0200" channel="1">
-    <title lang="ru">Прикордонний картель</title>
-  </programme>
-  <programme start="20261215114300 +0200" stop="20261215133000 +0200" channel="1">
-    <title lang="ru">Боротися до кінця</title>
-  </programme>
-  <programme start="20261215133000 +0200" stop="20261215150600 +0200" channel="1">
-    <title lang="ru">Тор: Бог грому</title>
-  </programme>
-  <programme start="20261215150600 +0200" stop="20261215164200 +0200" channel="1">
-    <title lang="ru">Кінець світу</title>
-  </programme>
-  <programme start="20261215164200 +0200" stop="20261215181800 +0200" channel="1">
-    <title lang="ru">Дьявольский треугольник</title>
-  </programme>
-  <programme start="20261215181800 +0200" stop="20261215195400 +0200" channel="1">
+  <programme start="20261213070800 +0200" stop="20261213072300 +0200" channel="1">
     <title lang="ru">Помпеї: Апокаліпсис</title>
   </programme>
-  <programme start="20261215195400 +0200" stop="20261215213600 +0200" channel="1">
-    <title lang="ru">Бугай</title>
+  <programme start="20261213072300 +0200" stop="20261213083500 +0200" channel="1">
+    <title lang="ru">Ніндзя. Незламне серце</title>
   </programme>
-  <programme start="20261215213600 +0200" stop="20261215230900 +0200" channel="1">
+  <programme start="20261213083500 +0200" stop="20261213091100 +0200" channel="1">
+    <title lang="ru">Острів монстрів</title>
+  </programme>
+  <programme start="20261213091100 +0200" stop="20261213100400 +0200" channel="1">
+    <title lang="ru">Метеор: Перший контакт</title>
+  </programme>
+  <programme start="20261213100400 +0200" stop="20261213103700 +0200" channel="1">
+    <title lang="ru">Атака грейхаундів</title>
+  </programme>
+  <programme start="20261213103700 +0200" stop="20261213112500 +0200" channel="1">
+    <title lang="ru">Контракти</title>
+  </programme>
+  <programme start="20261213112500 +0200" stop="20261213120100 +0200" channel="1">
+    <title lang="ru">Мавпа проти монстра</title>
+  </programme>
+  <programme start="20261213120100 +0200" stop="20261213125300 +0200" channel="1">
+    <title lang="ru">Під водою</title>
+  </programme>
+  <programme start="20261213125300 +0200" stop="20261213134800 +0200" channel="1">
+    <title lang="ru">Швидкісна відповідь</title>
+  </programme>
+  <programme start="20261213134800 +0200" stop="20261213142100 +0200" channel="1">
+    <title lang="ru">Кров вікінгів</title>
+  </programme>
+  <programme start="20261213142100 +0200" stop="20261213152500 +0200" channel="1">
+    <title lang="ru">Мегаудав</title>
+  </programme>
+  <programme start="20261213152500 +0200" stop="20261213154600 +0200" channel="1">
+    <title lang="ru">Нічия земля</title>
+  </programme>
+  <programme start="20261213154600 +0200" stop="20261213165300 +0200" channel="1">
+    <title lang="ru">Небезпечне небо</title>
+  </programme>
+  <programme start="20261213165300 +0200" stop="20261213171000 +0200" channel="1">
+    <title lang="ru">Не вір нікому</title>
+  </programme>
+  <programme start="20261213171000 +0200" stop="20261213183700 +0200" channel="1">
+    <title lang="ru">Місяць-метеорит</title>
+  </programme>
+  <programme start="20261213183700 +0200" stop="20261213183900 +0200" channel="1">
+    <title lang="ru">Грозовий шторм</title>
+  </programme>
+  <programme start="20261213183900 +0200" stop="20261213200600 +0200" channel="1">
+    <title lang="ru">Месники Грімм: Війни часу</title>
+  </programme>
+  <programme start="20261213200600 +0200" stop="20261213201600 +0200" channel="1">
+    <title lang="ru">Зрада (укр)</title>
+  </programme>
+  <programme start="20261213201600 +0200" stop="20261213212800 +0200" channel="1">
+    <title lang="ru">Небезпечне небо</title>
+  </programme>
+  <programme start="20261213212800 +0200" stop="20261213214800 +0200" channel="1">
+    <title lang="ru">Кривава весна (укр)</title>
+  </programme>
+  <programme start="20261213214800 +0200" stop="20261213231100 +0200" channel="1">
+    <title lang="ru">Незнайомці на порозі</title>
+  </programme>
+  <programme start="20261213231100 +0200" stop="20261213232200 +0200" channel="1">
+    <title lang="ru">Колайдер</title>
+  </programme>
+  <programme start="20261213232200 +0200" stop="20261214003600 +0200" channel="1">
+    <title lang="ru">Чужі проти Титаніка</title>
+  </programme>
+  <programme start="20261214003600 +0200" stop="20261214005500 +0200" channel="1">
+    <title lang="ru">Ніндзя. Незламне серце</title>
+  </programme>
+  <programme start="20261214005500 +0200" stop="20261214021500 +0200" channel="1">
+    <title lang="ru">Астероїдогеддон</title>
+  </programme>
+  <programme start="20261214021500 +0200" stop="20261214023100 +0200" channel="1">
+    <title lang="ru">Містерія</title>
+  </programme>
+  <programme start="20261214023100 +0200" stop="20261214034900 +0200" channel="1">
+    <title lang="ru">Виконавець</title>
+  </programme>
+  <programme start="20261214034900 +0200" stop="20261214041300 +0200" channel="1">
+    <title lang="ru">Спокутування гріхів</title>
+  </programme>
+  <programme start="20261214041300 +0200" stop="20261214051200 +0200" channel="1">
+    <title lang="ru">Колайдер</title>
+  </programme>
+  <programme start="20261214051200 +0200" stop="20261214054500 +0200" channel="1">
+    <title lang="ru">Смертельні перегони</title>
+  </programme>
+  <programme start="20261214054500 +0200" stop="20261214063700 +0200" channel="1">
+    <title lang="ru">Підозрюваний</title>
+  </programme>
+  <programme start="20261214063700 +0200" stop="20261214072800 +0200" channel="1">
+    <title lang="ru">Сезон акул</title>
+  </programme>
+  <programme start="20261214072800 +0200" stop="20261214080400 +0200" channel="1">
+    <title lang="ru">Містерія</title>
+  </programme>
+  <programme start="20261214080400 +0200" stop="20261214091000 +0200" channel="1">
+    <title lang="ru">Підозрюваний</title>
+  </programme>
+  <programme start="20261214091000 +0200" stop="20261214093800 +0200" channel="1">
+    <title lang="ru">Зрада</title>
+  </programme>
+  <programme start="20261214093800 +0200" stop="20261214104000 +0200" channel="1">
+    <title lang="ru">Подорож у джунглях</title>
+  </programme>
+  <programme start="20261214104000 +0200" stop="20261214110400 +0200" channel="1">
+    <title lang="ru">Бун: Мисливець за головами</title>
+  </programme>
+  <programme start="20261214110400 +0200" stop="20261214121400 +0200" channel="1">
+    <title lang="ru">Астероїдогеддон</title>
+  </programme>
+  <programme start="20261214121400 +0200" stop="20261214123100 +0200" channel="1">
+    <title lang="ru">Небезпечне небо</title>
+  </programme>
+  <programme start="20261214123100 +0200" stop="20261214134600 +0200" channel="1">
+    <title lang="ru">Грозовий шторм</title>
+  </programme>
+  <programme start="20261214134600 +0200" stop="20261214140100 +0200" channel="1">
+    <title lang="ru">Час смерті</title>
+  </programme>
+  <programme start="20261214140100 +0200" stop="20261214151800 +0200" channel="1">
+    <title lang="ru">Нічия земля</title>
+  </programme>
+  <programme start="20261214151800 +0200" stop="20261214152100 +0200" channel="1">
+    <title lang="ru">Морський змій</title>
+  </programme>
+  <programme start="20261214152100 +0200" stop="20261214164100 +0200" channel="1">
+    <title lang="ru">Зрада</title>
+  </programme>
+  <programme start="20261214164100 +0200" stop="20261214164200 +0200" channel="1">
+    <title lang="ru">Мегалодон: Відродження</title>
+  </programme>
+  <programme start="20261214164200 +0200" stop="20261214181100 +0200" channel="1">
+    <title lang="ru">Кров вікінгів</title>
+  </programme>
+  <programme start="20261214181100 +0200" stop="20261214181300 +0200" channel="1">
+    <title lang="ru">Метеор: Перший контакт</title>
+  </programme>
+  <programme start="20261214181300 +0200" stop="20261214192900 +0200" channel="1">
+    <title lang="ru">Інопланетний хижак</title>
+  </programme>
+  <programme start="20261214192900 +0200" stop="20261214194900 +0200" channel="1">
+    <title lang="ru">Не вір нікому</title>
+  </programme>
+  <programme start="20261214194900 +0200" stop="20261214210500 +0200" channel="1">
+    <title lang="ru">Зрадник</title>
+  </programme>
+  <programme start="20261214210500 +0200" stop="20261214213500 +0200" channel="1">
     <title lang="ru">Небезпечне небо: Мертва зона</title>
   </programme>
-  <programme start="20261215230900 +0200" stop="20261216004400 +0200" channel="1">
+  <programme start="20261214213500 +0200" stop="20261214223100 +0200" channel="1">
+    <title lang="ru">Кривава весна</title>
+  </programme>
+  <programme start="20261214223100 +0200" stop="20261214232700 +0200" channel="1">
+    <title lang="ru">Біла кров</title>
+  </programme>
+  <programme start="20261214232700 +0200" stop="20261214235300 +0200" channel="1">
+    <title lang="ru">Відстрочка</title>
+  </programme>
+  <programme start="20261214235300 +0200" stop="20261215005300 +0200" channel="1">
+    <title lang="ru">Далекий схил (жестова мова)</title>
+  </programme>
+  <programme start="20261215005300 +0200" stop="20261215012400 +0200" channel="1">
+    <title lang="ru">Номад: Початок</title>
+  </programme>
+  <programme start="20261215012400 +0200" stop="20261215023000 +0200" channel="1">
+    <title lang="ru">Світ предків</title>
+  </programme>
+  <programme start="20261215023000 +0200" stop="20261215024000 +0200" channel="1">
+    <title lang="ru">Світ предків</title>
+  </programme>
+  <programme start="20261215024000 +0200" stop="20261215035500 +0200" channel="1">
+    <title lang="ru">Кінець світу</title>
+  </programme>
+  <programme start="20261215035500 +0200" stop="20261215040800 +0200" channel="1">
+    <title lang="ru">Далекий схил</title>
+  </programme>
+  <programme start="20261215040800 +0200" stop="20261215053400 +0200" channel="1">
+    <title lang="ru">Далекий схил</title>
+  </programme>
+  <programme start="20261215053400 +0200" stop="20261215053900 +0200" channel="1">
+    <title lang="ru">Спокутування гріхів</title>
+  </programme>
+  <programme start="20261215053900 +0200" stop="20261215070600 +0200" channel="1">
+    <title lang="ru">Робопокаліпсис</title>
+  </programme>
+  <programme start="20261215070600 +0200" stop="20261215083400 +0200" channel="1">
+    <title lang="ru">Брудна брехня</title>
+  </programme>
+  <programme start="20261215083400 +0200" stop="20261215083800 +0200" channel="1">
+    <title lang="ru">Інопланетне вторгнення</title>
+  </programme>
+  <programme start="20261215083800 +0200" stop="20261215100100 +0200" channel="1">
+    <title lang="ru">Подорож у джунглях</title>
+  </programme>
+  <programme start="20261215100100 +0200" stop="20261215101200 +0200" channel="1">
+    <title lang="ru">Відстрочка</title>
+  </programme>
+  <programme start="20261215101200 +0200" stop="20261215111900 +0200" channel="1">
+    <title lang="ru">Прикордонний картель</title>
+  </programme>
+  <programme start="20261215111900 +0200" stop="20261215114300 +0200" channel="1">
+    <title lang="ru">Сан-Андреас: Мега-землетрус</title>
+  </programme>
+  <programme start="20261215114300 +0200" stop="20261215124600 +0200" channel="1">
+    <title lang="ru">Боротися до кінця</title>
+  </programme>
+  <programme start="20261215124600 +0200" stop="20261215133000 +0200" channel="1">
+    <title lang="ru">Помпеї: Апокаліпсис</title>
+  </programme>
+  <programme start="20261215133000 +0200" stop="20261215141400 +0200" channel="1">
+    <title lang="ru">Тор: Бог грому</title>
+  </programme>
+  <programme start="20261215141400 +0200" stop="20261215150600 +0200" channel="1">
+    <title lang="ru">Острів монстрів</title>
+  </programme>
+  <programme start="20261215150600 +0200" stop="20261215154300 +0200" channel="1">
+    <title lang="ru">Кінець світу</title>
+  </programme>
+  <programme start="20261215154300 +0200" stop="20261215164200 +0200" channel="1">
+    <title lang="ru">Атака грейхаундів</title>
+  </programme>
+  <programme start="20261215164200 +0200" stop="20261215170300 +0200" channel="1">
+    <title lang="ru">Дьявольский треугольник</title>
+  </programme>
+  <programme start="20261215170300 +0200" stop="20261215181800 +0200" channel="1">
+    <title lang="ru">Мавпа проти монстра</title>
+  </programme>
+  <programme start="20261215181800 +0200" stop="20261215183100 +0200" channel="1">
+    <title lang="ru">Помпеї: Апокаліпсис</title>
+  </programme>
+  <programme start="20261215183100 +0200" stop="20261215195400 +0200" channel="1">
+    <title lang="ru">Швидкісна відповідь</title>
+  </programme>
+  <programme start="20261215195400 +0200" stop="20261215200000 +0200" channel="1">
+    <title lang="ru">Бугай</title>
+  </programme>
+  <programme start="20261215200000 +0200" stop="20261215212500 +0200" channel="1">
+    <title lang="ru">Мегаудав</title>
+  </programme>
+  <programme start="20261215212500 +0200" stop="20261215213600 +0200" channel="1">
+    <title lang="ru">Небезпечне небо</title>
+  </programme>
+  <programme start="20261215213600 +0200" stop="20261215224900 +0200" channel="1">
+    <title lang="ru">Небезпечне небо: Мертва зона</title>
+  </programme>
+  <programme start="20261215224900 +0200" stop="20261215230900 +0200" channel="1">
+    <title lang="ru">Місяць-метеорит</title>
+  </programme>
+  <programme start="20261215230900 +0200" stop="20261216001700 +0200" channel="1">
     <title lang="ru">Акваріум мерців</title>
   </programme>
-  <programme start="20261216004400 +0200" stop="20261216021900 +0200" channel="1">
+  <programme start="20261216001700 +0200" stop="20261216004400 +0200" channel="1">
+    <title lang="ru">Месники Грімм: Війни часу</title>
+  </programme>
+  <programme start="20261216004400 +0200" stop="20261216014500 +0200" channel="1">
     <title lang="ru">Сезон акул</title>
+  </programme>
+  <programme start="20261216014500 +0200" stop="20261216021900 +0200" channel="1">
+    <title lang="ru">Зрада (укр)</title>
   </programme>
   <programme start="20261216021900 +0200" stop="20261216044100 +0200" channel="1">
     <title lang="ru">2025: Прелюдія до Інфуско</title>
